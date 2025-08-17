@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <div class="logo">MyStore</div>
+    <input type="text" placeholder="Search products..." class="search-bar">
+    <div class="cart-icon" onclick="toggleCart()"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></div>
+</header>
+
+<!-- Hero Section with Parallax -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Welcome to <span class="highlight">MyStore</span></h1>
+        <p>Shop the latest trends, top deals, and trusted brands all in one place.</p>
+        <button onclick="scrollToProducts()">Start Shopping</button>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+    <div class="feature">
+        <i class="fas fa-truck-fast"></i>
+        <h3>Fast Delivery</h3>
+        <p>Get your products delivered within 2–3 days.</p>
+    </div>
+    <div class="feature">
+        <i class="fas fa-check-circle"></i>
+        <h3>Trusted Quality</h3>
+        <p>Every item certified for premium quality.</p>
+    </div>
+    <div class="feature">
+        <i class="fas fa-headset"></i>
+        <h3>24/7 Support</h3>
+        <p>We are here to help you anytime.</p>
+    </div>
+</section>
+
+<!-- Products Section -->
+<section class="products" id="products">
+    <h2>Featured Products</h2>
+    <div class="product-grid" id="product-grid">
+        <!-- Products will be dynamically inserted here -->
+    </div>
+</section>
+
+<!-- Cart Section -->
+<div class="cart" id="cart">
+    <h3>Your Cart</h3>
+    <div id="cart-items"></div>
+    <p>Total: $<span id="cart-total">0</span></p>
+    <button onclick="checkout()">Checkout</button>
+    <button onclick="toggleCart()">Close</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
